@@ -23,4 +23,6 @@ Abre el **Navegador** de las gafas, escribe `manuelbd145.github.io/chupi-gualy-d
 
 Para no ver nunca el aviso de Play Protect: abre «Jugar ahora» con Chrome y pulsa «📲 Instalar en este dispositivo».
 
-Versión actual: 11.0. Cada versión del APK aparece en [Releases](../../releases) con su huella SHA-256.
+Las apps instaladas (Android y web instalada) se actualizan solas con cada versión nueva; solo si la propia app de Android cambia sale un aviso para bajar el APK nuevo desde aquí.
+
+Versión actual: 14.0. Cada versión del APK aparece en [Releases](../../releases) con su huella SHA-256.
